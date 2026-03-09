@@ -1,0 +1,255 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional portfolio of Sao Mary, a web development student focused on responsive frontend applications." />
+  <title>Mary Sao | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-badge">MS</span>
+        <span>Mary Sao</span>
+      </a>
+      <button class="menu-toggle" aria-controls="main-menu" aria-expanded="false">Menu</button>
+      <nav aria-label="Main navigation">
+        <ul class="menu" id="main-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="kicker">JUNIOR FRONTEND WEB DEVELOPER</p>
+          <h1>Mary Sao<br /><span>Portfolio</span></h1>
+          <p class="hero-copy">
+            I am a Web Development student at Passerelles Numeriques Cambodia (PNC), focused on building
+            responsive and user-friendly websites using HTML, CSS, JavaScript, PHP, and modern web tools.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+            <!-- <a href="#" class="btn btn-outline">Download CV</a> -->
+          </div>
+        </div>
+
+        <aside class="profile-card reveal" aria-label="Profile card">
+          <div class="profile-photo" role="img" aria-label="Mary Sao portrait illustration">
+             <img src="Image/image1.png" alt="Portrait of Mary Sao">
+          </div>
+          <h2>Mary Sao</h2>
+          <p>Web Development Student at PNC</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container reveal">
+        <p class="section-tag">ABOUT ME</p>
+        <h2>My Profile</h2>
+        <p>
+          Hello, my name is Mary Sao. I am currently studying Web Development at
+          <strong>Passerelles Numeriques Cambodia</strong> and I am passionate about frontend engineering.
+        </p>
+        <p>
+          I have practical experience with JavaScript, HTML, CSS, Laravel, Node.js, Figma, and backend topics
+          including Databases, PHP, OOP, and Docker.
+        </p>
+        <p>
+          Through team and individual projects, I have strengthened my problem-solving, collaboration, and project
+          delivery skills. I am seeking internship or junior opportunities to grow and contribute to meaningful work.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container skills-layout">
+        <article class="skill-block reveal">
+          <h3>Frontend Skills</h3>
+          <ul class="chip-list">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Tailwind</li>
+          </ul>
+        </article>
+
+        <article class="skill-block reveal">
+          <h3>Backend & Tools</h3>
+          <ul class="chip-list">
+            <li>PHP</li>
+            <li>Laravel</li>
+            <li>Node.js</li>
+            <li>Figma</li>
+            <li>Git</li>
+            <li>Docker</li>
+          </ul>
+        </article>
+
+        <article class="skill-block reveal">
+          <h3>Soft Skills</h3>
+          <ul class="chip-list">
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Problem Solving</li>
+            <li>Time Management</li>
+            <li>Adaptability</li>
+            <li>Self Learning</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="projects-head reveal">
+          <div>
+            <h2>My Recent Projects</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Project filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+            <button class="filter-btn" data-filter="backend">Backend</button>
+            <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="frontend">
+            <div class="card-top card-top-a">
+              <img src="Image/image3.png" alt="Smart Healthy Food project preview" />
+            </div>
+            <div class="card-content">
+              <h3>Smart Healthy Food</h3>
+              <p>Responsive web interface project focused on clean layout, accessibility, and clear user navigation.</p>
+              <div class="card-actions">
+                <a href="https://github.com/marysao2206/Project-web-design.git" target="_blank" rel="noopener noreferrer" class="btn btn-small">View Code</a>
+                <a href="https://project-web-design-one.vercel.app/abuot.html" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="backend">
+            <div class="card-top card-top-b">
+              <img src="Image/image5.png" alt="Algorithm project preview" />
+            </div>
+            <div class="card-content">
+              <h3>Algorithm</h3>
+              <p>Interactive frontend project to visualize algorithm logic and improve understanding of data flow.</p>
+              <div class="card-actions">
+                <a href="https://github.com/marysao2206/Random_student_app_project.git" target="_blank" rel="noopener noreferrer" class="btn btn-small">View Code</a>
+                <a href="https://random-student-app-project.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="card-top card-top-c">
+              <img src="Image/image4.png" alt="Inventory project preview" />
+            </div>
+            <div class="card-content">
+              <h3>Inventory</h3>
+              <p>Productivity application concept for organizing assignments, deadlines, and personal study tasks.</p>
+              <div class="card-actions">
+                <a href="https://github.com/YOUR_GITHUB_USERNAME/inventory-project" target="_blank" rel="noopener noreferrer" class="btn btn-small">View Code</a>
+                <a href="https://inventory-javascripproject.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="center reveal">
+          <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View All Projects</a>
+        </div>
+
+        <!-- <div class="advisor reveal">
+          <div>
+            <h3>Project Advisor</h3>
+            <p>Get a project idea that matches your current frontend and backend skills.</p>
+          </div>
+          <button class="btn btn-primary" id="ideaBtn">Get Project Idea</button>
+        </div>
+        <p class="idea-output" id="ideaOutput" aria-live="polite"></p>
+      </div> -->
+    </section>
+
+    <section class="section works">
+      <div class="container work-grid">
+        <article class="work-card reveal">
+          <span class="work-no">01</span>
+          <h3>Static Website Design</h3>
+          <p class="small-tag">FRONTEND PROJECT</p>
+          <p>Designed and developed a complete static website with strong focus on user experience and interface quality.</p>
+        </article>
+
+        <article class="work-card reveal">
+          <span class="work-no">02</span>
+          <h3>Responsive Website Development</h3>
+          <p class="small-tag">WEB DESIGN PROJECT</p>
+          <p>Built responsive pages from scratch using semantic HTML and modern CSS for desktop and mobile users.</p>
+        </article>
+
+        <article class="work-card reveal">
+          <span class="work-no">03</span>
+          <h3>Algorithm Project</h3>
+          <p class="small-tag">ALGORITHM PROJECT</p>
+          <p>Created practical algorithmic solutions and strengthened debugging, logic, and code organization skills.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-head reveal">
+          <h2>Let's Work Together</h2>
+        </div>
+        <div class="contact-cards">
+          <article class="contact-card reveal">
+            <span class="contact-icon" aria-hidden="true">P</span>
+            <h3>Phone</h3>
+            <p>+855 16 402 149</p>
+            <a href="tel:+85516402149" class="btn btn-primary btn-full">Call Me</a>
+          </article>
+
+          <article class="contact-card reveal">
+            <span class="contact-icon" aria-hidden="true">T</span>
+            <h3>Telegram</h3>
+            <p>@SAO_MARY<br />+855 96 701 4332</p>
+            <a href="https://t.me/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Message on Telegram</a>
+          </article>
+
+          <article class="contact-card reveal">
+            <span class="contact-icon" aria-hidden="true">E</span>
+            <h3>Email</h3>
+            <p>mary.sao@student.passerellesnumeriques.org</p>
+            <a href="mailto:mary.sao@student.passerellesnumeriques.org" class="btn btn-primary btn-full">Send Email</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Mary Sao. All rights reserved. Web Developer Portfolio.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
